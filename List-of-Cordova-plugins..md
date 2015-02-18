@@ -12,7 +12,7 @@ The following are the Cordova plugins that are in use in the Scrollback android 
 4. **Device**: Defines a global device object that contains information about the current device's hardware and software.
 [Repo] (https://github.com/apache/cordova-plugin-device)
 
-5. **File**: Implements a File API for reading and writing to the phone's filesystem.
+5. **File**: Implements a File API for reading and writing to the phone's filesystem. Possibly a dependency.
 [Repo] (https://github.com/apache/cordova-plugin-file)
 
 6. **LauncyMyApp**: Provides deep-linking for the app (Allows scrollback.io links to be opened with the Android application).
