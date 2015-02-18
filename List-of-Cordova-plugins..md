@@ -1,3 +1,5 @@
+The following are the Cordova plugins that are in use in the Scrollback android application. 
+
 1. InappBrowser: Used by the Google module for oauth.
 [Repo](https://github.com/apache/cordova-plugin-inappbrowser) 
 
