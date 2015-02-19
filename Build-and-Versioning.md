@@ -13,3 +13,28 @@ The cordova project has to be versioned before each new apk is released on the a
 ``` https://local.scrollback.io/me?platform=cordova-android&app-version=1.1 ```
 
 The server would in turn parse the version and handle it appropriately by serving the required files. It is not requried to manually set the version number in index.html as this will be handled during the build process described below.
+
+## Build Process
+
+Before doing the build ensure that ``` scrollback.keystore ``` which is the key for signing the app is present in the phonegap directory. 
+
+### Staging App
+
+To build the staging app, run release.sh:
+
+``` ./release.sh alpha <version> ```
+
+The ``` <verison> ``` param represents the version number of the app to be generated. 
+
+The generated apk would be present under ``` platforms/android/ant-build/app-release.apk ```.
+
+
+### Release App
+
+To build the production app, run release.sh with the following syntax: 
+
+``` ./release.sh beta <version> ```
+
+If a new version of the app is being generated, the newly genrated files will have to be committed and pushed to the repo. The release apk will be present at ``` platforms/android/ant-build/app-release.apk
+
+Once the apk is generated, please ensure the correctness of the redirect URL in the file ``` assets/www/index.html ``` inside the apk.
