@@ -12,3 +12,4 @@ The cordova project has to be versioned before each new apk is released on the a
 
 ``` https://local.scrollback.io/me?platform=cordova-android&app-version=1.1 ```
 
+The server would in turn parse the version and handle it appropriately by serving the required files. It is not requried to manually set the version number in index.html as this will be handled during the build process described below.
