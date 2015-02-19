@@ -10,8 +10,5 @@ The ```public/s/phonegap``` directory is a git submodule and this points to the 
 
 The cordova project has to be versioned before each new apk is released on the appstore. Versioning ensures that older versions of the app are backward compatible with the server side Scrollback code. The app is versioned by providing the version number as part of the redirect URL inside index.html. For instance, the URL for version 1.1 would be: 
 
-```https://local.scrollback.io/me?platform=cordova-android&app-version=1.1```
+``` https://local.scrollback.io/me?platform=cordova-android&app-version=1.1 ```
 
-The server would in turn parse the version and handle it appropriately by serving the required files. It is not requried to manually set the version number in index.html as this will be handled during the build process described below.
-
-## Build Process
