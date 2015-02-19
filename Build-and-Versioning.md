@@ -38,4 +38,4 @@ To build the production app, run release.sh with the following syntax:
 If a new version of the app is being generated, the newly genrated files will have to be committed and pushed to the repo. The release apk will be present at ``` platforms/android/ant-build/app-release.apk
 
 
-#### Once the apk is generated, the correctness of the redirect URL has to be ensured in **
+#### Once the apk is generated, the correctness of the redirect URL has to be ensured in ``` assets/www/index.html ``` present inside the apk.
